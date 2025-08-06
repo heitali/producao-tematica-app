@@ -1,0 +1,35 @@
+<div class="sistema-box">
+    <button>Cadastrar novo sistema</button>
+    <div class = "input-box">
+        <label>Localizar:</label>
+        <input type = "text" placeholder="Localizar qual registro?" (input)="search($event)">
+    </div>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th></th>
+            <th>Sistema</th>
+            <th>Sigla</th>
+            <th>Link</th>
+            <th></th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody *ngFor="let sistema of sistemas">
+        <tr>
+            <td></td>
+            <td>{{ sistema.sistema}}</td>
+            <td>{{ sistema.sigla }}</td>
+            <td>{{ sistema.link}}</td>
+            <td>
+                <button>Editar</button>
+                <button>Detalhes</button>
+            </td>
+            <td>
+                <button>Excluir</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
